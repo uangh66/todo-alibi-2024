@@ -17,6 +17,8 @@ def validate(line: str) -> None:
         raise ValueError("entry must be a single line")
     if len(line) > 200:
         raise ValueError(f"entry is {len(line)} characters; limit is 200")
+    if "TODO" not in line or "2024" not in line:
+        raise ValueError("entry must name the 2024 TODO it excuses")
 
 
 def main() -> None:
